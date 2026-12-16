@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Ao utilizar os dados, cite este conjunto e o artigo indicado no README."
+type: dataset
+title: "Dados do Índice de Vulnerabilidade Térmica Urbana do Município do Rio de Janeiro"
+authors:
+  - family-names: Galeazzi
+    given-names: Carolina Hartmann
+  - family-names: Paz
+    given-names: Alexandre Mário Oliveira Santos da
+  - family-names: Neves
+    given-names: André Magno
+version: "1.0.0"
