@@ -11,9 +11,6 @@ O Índice de Vulnerabilidade Térmica Urbana (IVTU) combina indicadores do Censo
 | Uso | Arquivo | Conteúdo |
 |---|---|---|
 | Abrir no QGIS | [IVTU.gpkg](geo/IVTU.gpkg) | Camada ivtu, SIRGAS 2000, EPSG 4674 |
-| Analisar as classes | [setores.csv](dados/setores.csv) | 13.756 setores com população, indicadores, escores e classes |
-| Conferir a ACP | [modelagem.csv](dados/modelagem.csv) | 13.782 setores antes do recorte cartográfico |
-| Identificar a diferença entre bases | [fora_do_mapa.csv](dados/fora_do_mapa.csv) | 26 setores com 589 moradores |
 | Consultar as variáveis | [Dicionário](docs/dicionario.md) | Unidades e orientação dos indicadores |
 | Entender os cálculos | [Método e fontes](docs/metodo.md) | Procedimentos, referências e limites |
 | Reproduzir a tabela | [Script Python](scripts/conferir.py) | Validação dos escores, do índice e das classes |
