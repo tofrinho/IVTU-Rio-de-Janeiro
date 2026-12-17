@@ -4,7 +4,7 @@ Dados por setor censitário do artigo *Índice de Vulnerabilidade Térmica do Mu
 
 O Índice de Vulnerabilidade Térmica Urbana (IVTU) combina indicadores do Censo 2022 com medidas de vegetação, superfícies construídas e temperatura da superfície obtidas em 16 de fevereiro de 2025. No recorte mapeado, **2.784.457 moradores (44,83%)** viviam em setores de vulnerabilidade alta ou muito alta.
 
-![Classes do IVTU nas porções urbanizadas dos setores do Rio de Janeiro](mapas/ivtu.png)
+![Classes do IVTU nos setores do município do Rio de Janeiro](ivtu.png)
 
 ## Escolha do arquivo
 
