@@ -13,7 +13,6 @@ O Índice de Vulnerabilidade Térmica Urbana (IVTU) combina indicadores do Censo
 | Abrir no QGIS | [IVTU.gpkg](geo/IVTU.gpkg) | Camada ivtu, SIRGAS 2000, EPSG 4674 |
 | Consultar as variáveis | [Dicionário](docs/dicionario.md) | Unidades e orientação dos indicadores |
 | Entender os cálculos | [Método e fontes](docs/metodo.md) | Procedimentos, referências e limites |
-| Reproduzir a tabela | [Script Python](scripts/conferir.py) | Validação dos escores, do índice e das classes |
 
 Para baixar o conjunto completo, use **Code → Download ZIP**. No QGIS, abra a camada **ivtu** e aplique simbologia categorizada por **classe_id**, em ordem crescente de vulnerabilidade. Os CSV usam UTF-8, ponto e vírgula como separador e vírgula decimal. Importe **CD_SETOR** como texto.
 
@@ -30,20 +29,7 @@ Para baixar o conjunto completo, use **Code → Download ZIP**. No QGIS, abra a 
 
 Os [limites das classes](resultados/classes.csv) foram calculados pelo método de Jenks. O índice representa condições relativas dos territórios. A cena de satélite registra a temperatura da superfície em uma manhã de verão. A interpretação da exposição individual, da temperatura do ar e da evolução histórica exige dados adicionais.
 
-### Mapas dos componentes
 
-[Exposição térmica](mapas/cp1.png) · [Capacidade adaptativa em sentido inverso](mapas/cp2.png) · [Sensibilidade social](mapas/cp3.png) · [Sensibilidade infraestrutural](mapas/cp4.png)
-
-## Conferência dos resultados
-
-Com Python 3.10 ou superior, execute na pasta principal, após descompactar todos os arquivos.
-
-```bash
-python -m pip install -r requirements.txt
-python scripts/conferir.py
-```
-
-No Windows, o comando `py` também pode ser usado no lugar de `python`. A execução lê os dados locais e imprime os resultados. A mensagem final esperada é “Conferência concluída. A Tabela 2 confere.” A reprodução começa nos 11 indicadores e na orientação de referência dos quatro componentes. Consulte o [método](docs/metodo.md) para os limites da verificação.
 
 ## Citação e uso
 
