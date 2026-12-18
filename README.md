@@ -1,4 +1,4 @@
-# Ìndice de vulnerabilidade térmica do Rio de Janeiro
+# Índice de vulnerabilidade térmica do Rio de Janeiro
 
 Dados por setor censitário do artigo *Índice de Vulnerabilidade Térmica do Município do Rio de Janeiro*, de Carolina Hartmann Galeazzi, Alexandre Mário Oliveira Santos da Paz e André Magno Neves.
 
