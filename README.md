@@ -1,10 +1,10 @@
-# Vulnerabilidade térmica urbana no Rio de Janeiro
+# Ìndice de vulnerabilidade térmica do Rio de Janeiro
 
 Dados por setor censitário do artigo *Índice de Vulnerabilidade Térmica do Município do Rio de Janeiro*, de Carolina Hartmann Galeazzi, Alexandre Mário Oliveira Santos da Paz e André Magno Neves.
 
-O Índice de Vulnerabilidade Térmica Urbana (IVTU) combina indicadores do Censo 2022 com medidas de vegetação, superfícies construídas e temperatura da superfície obtidas em 16 de fevereiro de 2025. No recorte mapeado, **2.784.457 moradores (44,83%)** viviam em setores de vulnerabilidade alta ou muito alta.
+O Índice de Vulnerabilidade Térmica Urbana (IVTU) combina indicadores do Censo 2022  com imagens de satélite (LST, NVDI, NVBI). No recorte mapeado, **2.784.457 moradores (44,83%)** viviam em setores de vulnerabilidade alta ou muito alta.
 
-![Classes do IVTU nos setores do município do Rio de Janeiro](ivtu.png)
+![ Índice de Vulnerabilidade Térmica (IVTU)](ivtu.png)
 
 ## Escolha do arquivo
 
@@ -14,7 +14,7 @@ O Índice de Vulnerabilidade Térmica Urbana (IVTU) combina indicadores do Censo
 | Consultar as variáveis | [Dicionário](docs/dicionario.md) | Unidades e medidas  |
 | Fontes| [fontes](docs/fontes.md) | Fontes |
 
-Para baixar o conjunto completo, use **Code → Download ZIP**. No QGIS, abra a camada **ivtu** e aplique simbologia categorizada por **classe_id**, em ordem crescente de vulnerabilidade. Os CSV usam UTF-8, ponto e vírgula como separador e vírgula decimal. Importe **CD_SETOR** como texto.
+Para baixar o conjunto completo, use **Code → Download ZIP**. No QGIS, abra a camada IVTU e aplique simbologia categorizada por **classe_id**, em ordem crescente de vulnerabilidade. Os CSV usam UTF-8, ponto e vírgula como separador e vírgula decimal. Importe **CD_SETOR** como texto.
 
 ## Distribuição dos moradores
 
