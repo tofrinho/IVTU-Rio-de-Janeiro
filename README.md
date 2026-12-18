@@ -2,7 +2,7 @@
 
 Dados por setor censitário do artigo *Índice de Vulnerabilidade Térmica do Município do Rio de Janeiro*, de Carolina Hartmann Galeazzi, Alexandre Mário Oliveira Santos da Paz e André Magno Neves.
 
-O Índice de Vulnerabilidade Térmica Urbana (IVTU) combina indicadores do Censo 2022  com imagens de satélite (LST, NVDI, NVBI). No recorte mapeado, **2.784.457 moradores (44,83%)** viviam em setores de vulnerabilidade alta ou muito alta.
+O Índice de Vulnerabilidade Térmica Urbana (IVTU) combina indicadores do Censo 2022  com imagens de satélite (LST, NVDI, NVBI). No recorte mapeado, **2.784.457 moradores (44,83%)** vivem em setores de vulnerabilidade alta ou muito alta.
 
 ![ Índice de Vulnerabilidade Térmica (IVTU)](iVTU_g.png)
 
