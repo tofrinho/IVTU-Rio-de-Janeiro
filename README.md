@@ -12,7 +12,7 @@ O Índice de Vulnerabilidade Térmica Urbana (IVTU) combina indicadores do Censo
 |---|---|---|
 | Abrir no QGIS | [IVTU.gpkg](geo/IVTU.gpkg) | Camada ivtu, SIRGAS 2000, EPSG 4674 |
 | Consultar as variáveis | [Dicionário](docs/dicionario.md) | Unidades e orientação dos indicadores |
-| Entender os cálculos | [Método e fontes](docs/metodo.md) | Procedimentos, referências e limites |
+| Fontes| [fontes](docs/fontes.md) | Fontes |
 
 Para baixar o conjunto completo, use **Code → Download ZIP**. No QGIS, abra a camada **ivtu** e aplique simbologia categorizada por **classe_id**, em ordem crescente de vulnerabilidade. Os CSV usam UTF-8, ponto e vírgula como separador e vírgula decimal. Importe **CD_SETOR** como texto.
 
