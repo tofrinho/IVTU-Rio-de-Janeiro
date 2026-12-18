@@ -4,7 +4,7 @@ Dados por setor censitário do artigo *Índice de Vulnerabilidade Térmica do Mu
 
 O Índice de Vulnerabilidade Térmica Urbana (IVTU) combina indicadores do Censo 2022  com imagens de satélite (LST, NVDI, NVBI). No recorte mapeado, **2.784.457 moradores (44,83%)** viviam em setores de vulnerabilidade alta ou muito alta.
 
-![ Índice de Vulnerabilidade Térmica (IVTU)](ivtu.png)
+![ Índice de Vulnerabilidade Térmica (IVTU)](ivtu (1).png)
 
 ## Escolha do arquivo
 
