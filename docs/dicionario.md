@@ -22,7 +22,3 @@ Cada linha representa um setor censitário. As proporções estão na escala de 
 | IVTU_bruto | Soma simples dos quatro escores | Adimensional |
 | IVTU_ponderado | Soma ponderada pela variância relativa dos componentes | Adimensional |
 | IVTU_ponderado_normalizado | Índice ponderado após transformação mínimo-máximo | 0 a 1 |
-
-Em classes.csv, maximo é o maior valor observado em cada classe e percentual é a participação dos moradores no total mapeado, na escala de 0 a 100. A coluna fid do GeoPackage é um identificador interno. Use CD_SETOR nas junções.
-
-O artigo descreve os indicadores de entorno como proporções de domicílios. A planilha contém as proporções prontas. Para refazer esses dois indicadores desde a fonte é necessário confirmar os denominadores e as unidades de observação nos arquivos de origem. A mesma cautela vale para o universo etário de Analf.
